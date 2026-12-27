@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://drag5y5mbvc55"]
+
+[ext_resource type="Script" uid="uid://btxpbrba5kn0p" path="res://scripts/example.gd" id="1_o2hte"]
+
+[node name="example_input_remapper" type="Node2D" unique_id=79325090]
+script = ExtResource("1_o2hte")
+
+[node name="primary" type="Button" parent="." unique_id=643034332]
+offset_left = 593.0
+offset_top = 263.0
+offset_right = 652.0
+offset_bottom = 294.0
+focus_mode = 0
+action_mode = 0
+text = "Input: "
+
+[node name="secondary" type="Button" parent="." unique_id=2082661295]
+offset_left = 593.0
+offset_top = 300.0
+offset_right = 652.0
+offset_bottom = 331.0
+text = "Input: "
+
+[node name="save" type="Button" parent="." unique_id=819922930]
+offset_left = 599.0
+offset_top = 339.0
+offset_right = 642.0
+offset_bottom = 370.0
+text = "save"
+
+[node name="text" type="Label" parent="." unique_id=16887941]
+visible = false
+offset_left = 556.0
+offset_top = 217.0
+offset_right = 697.0
+offset_bottom = 240.0
+text = "Please enter a key"
+
+[connection signal="pressed" from="primary" to="." method="_on_primary_pressed"]
+[connection signal="pressed" from="secondary" to="." method="_on_secondary_pressed"]
+[connection signal="pressed" from="save" to="." method="_on_save_pressed"]
