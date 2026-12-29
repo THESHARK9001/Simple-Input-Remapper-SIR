@@ -1,6 +1,6 @@
 extends Node
 
 var keys: Dictionary = {
-	"primary" = "",
-	"secondary" = ""
+	"primary" = 1,
+	"secondary" = 2
 }

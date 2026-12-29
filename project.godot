@@ -11,6 +11,8 @@ config_version=5
 [application]
 
 config/name="Simple Input Remapper (SIR)"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="AndromedaDev/SIR"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -22,6 +24,8 @@ Globals="*uid://cnlbusdvxs6du"
 
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

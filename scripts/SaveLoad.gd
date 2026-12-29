@@ -3,8 +3,8 @@ extends Node
 const settings_location = "user://keybinds.dat"
 
 var keys: Dictionary = {
-	"primary" = "",
-	"secondary" = ""
+	"primary" = 1,
+	"secondary" = 2
 }
 
 func _ready() -> void:
@@ -25,3 +25,6 @@ func _load():
 		var save_data = data.duplicate()
 		keys.primary = save_data.primary
 		keys.secondary = save_data.secondary
+		Globals.keys = SaveLoad.keys
+		for val in Globals.keys.values():
+			InputRemap.input.append(val)
